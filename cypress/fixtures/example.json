@@ -1,0 +1,17 @@
+{
+  "name": "Manuel",
+  "lastName": "Garcia",
+  "email": "manuel@gmail.com",
+  "validEmail": "manuel1@gmail.com",
+  "password": "123456",
+  "day": "12",
+  "month": "February",
+  "year": "1990",
+  "company": "QA Company",
+  "address": "123 Main St",
+  "country": "United States",
+  "state": "California",
+  "city": "Los Angeles",
+  "zipcode": "90001",
+  "mobile": "1234567890"
+}
